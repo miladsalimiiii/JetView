@@ -30,7 +30,7 @@ private class WebAppInterface(private val bridge: WebViewBridge) {
 
 @SuppressLint("SetJavaScriptEnabled")
 @Composable
-actual fun WebView(
+actual fun JetView(
     state: WebViewState,
     modifier: Modifier,
     navigator: WebViewNavigator,

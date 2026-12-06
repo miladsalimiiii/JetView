@@ -26,7 +26,7 @@ import platform.darwin.NSObject
 
 @OptIn(ExperimentalForeignApi::class)
 @Composable
-actual fun WebView(
+actual fun JetView(
     state: WebViewState,
     modifier: Modifier,
     navigator: WebViewNavigator,

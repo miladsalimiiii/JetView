@@ -7,7 +7,7 @@ import io.github.miladsalimi.jetview.domain.model.WebViewState
 import io.github.miladsalimi.jetview.presentation.state.rememberWebViewNavigator
 
 @Composable
-expect fun WebView(
+expect fun JetView(
     state: WebViewState,
     modifier: Modifier = Modifier,
     navigator: WebViewNavigator = rememberWebViewNavigator(),
