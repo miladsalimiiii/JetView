@@ -41,7 +41,7 @@ Column(modifier = Modifier.fillMaxSize()) {
         Text("Back")
     }
 
-    WebView(
+    JetView(
         state = state,
         navigator = navigator,
         modifier = Modifier.fillMaxSize()
