@@ -13,7 +13,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import io.github.miladsalimi.jetview.domain.model.LoadingState
 import io.github.miladsalimi.jetview.domain.model.WebContent
-import io.github.miladsalimi.jetview.presentation.component.WebView
+import io.github.miladsalimi.jetview.presentation.component.JetView
 import io.github.miladsalimi.jetview.presentation.state.rememberWebViewNavigator
 import io.github.miladsalimi.jetview.presentation.state.rememberWebViewState
 
@@ -246,7 +246,7 @@ fun App() {
                             }
 
                             Box(modifier = Modifier.fillMaxSize().weight(1f)) {
-                                WebView(
+                                JetView(
                                     state = webViewState,
                                     navigator = navigator,
                                     modifier = Modifier.fillMaxSize()
@@ -288,7 +288,7 @@ fun App() {
                                 }
                             }
 
-                            WebView(
+                            JetView(
                                 state = htmlWebViewState,
                                 modifier = Modifier.fillMaxSize().weight(1f)
                             )
@@ -315,7 +315,7 @@ fun App() {
                                 }
                             }
 
-                            WebView(
+                            JetView(
                                 state = dataWebViewState,
                                 modifier = Modifier.fillMaxSize().weight(1f)
                             )
@@ -357,7 +357,7 @@ fun App() {
                                 }
                             }
 
-                            WebView(
+                            JetView(
                                 state = webViewState,
                                 navigator = navigator,
                                 modifier = Modifier.fillMaxSize().weight(1f)
